@@ -1,3 +1,5 @@
 1. Benutzerregistrierung erstellen
 2. Aufgaben hinzufügen
 3. Aufgaben löschen
+4. Aufgaben bearbeiten
+5. Aufgaben als erledigt markieren
