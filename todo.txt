@@ -1,5 +1,7 @@
-1. Benutzerregistrierung erstellen
-2. Aufgaben hinzufügen
-3. Aufgaben löschen
-4. Aufgaben bearbeiten
-5. Aufgaben als erledigt markieren
+
+1. Benutzerregistrierung erstellen – Priorität: hoch
+2. Aufgaben hinzufügen – Priorität: mittel
+3. Aufgaben löschen – Priorität: niedrig
+4. Aufgaben bearbeiten – Priorität: mittel
+5. Aufgaben als erledigt markieren – Priorität: hoch
+6. Aufgaben priorisieren – Priorität: hoch
