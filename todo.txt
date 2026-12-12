@@ -6,3 +6,4 @@
 5. Aufgaben als erledigt markieren – Priorität: hoch
 6. Aufgaben priorisieren – Priorität: hoch
 7. Aufgaben nach Priorität sortieren – Priorität: mittel
+7. Alle Aufgaben sofort löschen
