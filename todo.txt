@@ -9,3 +9,4 @@
 8. Benutzeroberfläche verbessern
 9. Projekt auf GitHub veröffentlichen
 10. Merge Konflikt
+11. Merch Konflickt test
